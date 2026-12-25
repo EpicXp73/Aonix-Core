@@ -3,27 +3,25 @@
 Intelligent Protection. Complete Control.
 
 <p align="center">
-  <strong>The Next-Generation Discord Security & Management Ecosystem</strong>
+  <img src="docs/assets/aonix-dashboard-overview.png" alt="AONIX CORE Dashboard" width="100%">
 </p><p align="center">
-  <img src="src/assets/images/aonix_banner_obsidian_1798179108042.jpg" alt="AONIX CORE Banner" width="100%">
+  <strong>The Ultimate Discord Security & Management Ecosystem</strong>
 </p><p align="center">
   <img src="https://img.shields.io/badge/Project-AONIX%20CORE-2563EB?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Type-Discord%20Security-111827?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Category-Discord%20Security-111827?style=for-the-badge">
   <img src="https://img.shields.io/badge/Language-TypeScript-3178C6?style=for-the-badge">
   <img src="https://img.shields.io/badge/Status-Development-orange?style=for-the-badge">
 </p>---
 
 🚀 About AONIX CORE
 
-AONIX CORE is an advanced Discord server security and management ecosystem designed to provide intelligent protection, powerful moderation, server customization, and centralized management.
+AONIX CORE is an advanced Discord security and management ecosystem designed to protect Discord communities with intelligent security monitoring, advanced moderation, automation, and centralized server management.
 
-Built with a modular architecture, AONIX CORE aims to bring security, automation, and premium server management together in one unified platform.
+Our mission is to deliver a unified platform where security, customization, and server management work together.
 
-Our primary mission is simple:
+Intelligent Protection. Complete Control.
 
-«Protect Discord communities with intelligent security, advanced monitoring, and complete server control.»
-
-✨ Core Features
+✨ Features
 
 🛡️ Advanced Security
 
@@ -32,37 +30,37 @@ Our primary mission is simple:
 - Anti-Spam Detection
 - Anti-Phishing Detection
 - Webhook Abuse Monitoring
+- Permission Abuse Monitoring
 - Suspicious Activity Detection
-- Permission Change Monitoring
 - Security Incident Tracking
 - Threat Signal Evaluation
 - Security Score System
 
-🔨 Moderation System
+🔨 Advanced Moderation
 
 - Ban & Kick Management
 - Warning System
 - Timeout Management
 - Moderation Cases
 - Moderation Logs
-- Automated Moderation
+- Auto Moderation
 - Server Lockdown
-- Quarantine Workflow
+- Quarantine Workflows
 
-🎵 Music Management
+🎵 Music System
 
-- Music Dashboard Interface
+- Music Dashboard
 - Queue Management
-- Play Controls
-- Pause & Resume
-- Skip & Stop
-- Shuffle & Loop
-- Volume Controls
+- Play & Pause Controls
+- Resume & Skip
+- Stop & Shuffle
+- Loop Controls
+- Volume Management
 - Autoplay Configuration
 
 Full Discord voice playback integration is under development.
 
-🎨 Custom Branding
+🎨 Custom Server Branding
 
 - Individual Server Logos
 - Custom Dashboard Banners
@@ -72,7 +70,7 @@ Full Discord voice playback integration is under development.
 - Custom Button Configuration
 - Independent Server Branding
 
-👑 Premium Ecosystem
+👑 Premium System
 
 - FREE Plan
 - PRO Plan
@@ -88,9 +86,9 @@ Full Discord voice playback integration is under development.
 - Auto Roles
 - Reaction Roles
 - Ticket Management
-- Giveaway Management
+- Giveaway System
 - Leveling System
-- Economy Architecture
+- Economy
 - Temporary Voice Channels
 - Auto Responder
 - Server Analytics
@@ -98,11 +96,11 @@ Full Discord voice playback integration is under development.
 
 ---
 
-🖥️ Dashboard
+🖥️ Premium Dashboard
 
-AONIX CORE features a modern dark-themed dashboard designed for advanced Discord server management.
+AONIX CORE features a modern, dark-themed dashboard designed for advanced Discord server management.
 
-Dashboard sections include:
+Dashboard Modules
 
 - Overview
 - Security Center
@@ -117,24 +115,27 @@ Dashboard sections include:
 - Premium Management
 - Server Configuration
 - Audit History
+- Module Management
+- Server Analytics
 
 Dashboard Highlights
 
 - Modern Dark UI
-- Responsive Layout
-- Server-Specific Configuration
-- Custom Branding
+- Responsive Design
+- Multi-Server Management
+- Custom Server Branding
 - Security Monitoring Interface
 - Modular Management Panels
+- Individual Server Configuration
 
 ---
 
 🧩 Technology Stack
 
 Technology| Purpose
-TypeScript| Main Programming Language
+TypeScript| Programming Language
 React| Dashboard UI
-Vite| Frontend Development
+Vite| Frontend Tooling
 Tailwind CSS| Styling
 Node.js| Backend Runtime
 Express.js| API Server
@@ -166,6 +167,10 @@ AONIX-CORE/
 │   │   └── PublicSite.tsx
 │   │
 │   ├── db/
+│   │   ├── schema.ts
+│   │   ├── queries.ts
+│   │   └── index.ts
+│   │
 │   ├── lib/
 │   ├── middleware/
 │   └── types/
@@ -174,11 +179,14 @@ AONIX-CORE/
 │   └── docker/
 │
 ├── docs/
-├── tests/
+│   └── assets/
+│       └── aonix-dashboard-overview.png
 │
+├── tests/
 ├── server.ts
 ├── package.json
 ├── bun.lock
+├── .env.example
 └── README.md
 
 ---
@@ -191,7 +199,6 @@ Requirements
 - Bun
 - PostgreSQL
 - Git
-- Discord Developer Application
 
 1. Clone Repository
 
@@ -203,9 +210,13 @@ cd Aonix-Core
 
 bun install
 
-3. Configure Environment
+3. Environment Configuration
 
-Create your ".env" file:
+Copy ".env.example" to ".env".
+
+cp .env.example .env
+
+Configure your environment variables:
 
 NODE_ENV=development
 PORT=3000
@@ -224,50 +235,51 @@ FIREBASE_PROJECT_ID=
 FIREBASE_CLIENT_EMAIL=
 FIREBASE_PRIVATE_KEY=
 
-Never commit your actual ".env" file or expose your Discord Bot Token.
+IMPORTANT: Never publish your ".env" file, Discord Bot Token, OAuth Secret, Database Credentials, or Encryption Keys.
 
-4. Start Development
-
-Use the scripts defined in "package.json".
+4. Run Development
 
 bun run dev
 
-5. Build
+5. Build Project
 
 bun run build
 
-Note: Verify the required environment variables, database migrations, and runtime integrations before deployment. Not all planned services are currently implemented.
+Use the scripts defined in "package.json" and configure database migrations before deployment.
 
 ---
 
-🛡️ Security Architecture
+🔐 Security Architecture
 
 Security is the foundation of AONIX CORE.
 
-The architecture includes:
+Current Security Foundations
 
 - AES-256-GCM Encryption
 - HMAC-SHA256 Signature Verification
 - Threat Signal Evaluation
 - Security Event Tracking
 - Guild-Level Configuration
-- Permission Validation Architecture
-- Audit Logging
+- Security Scoring
+- Audit Logging Architecture
+- Sensitive Data Protection
 
-Security-sensitive features require production integration and testing before being relied upon in a live Discord server.
+Production security integrations and authorization controls are still under development.
 
 ---
 
 🗺️ Development Roadmap
 
-- [x] Initial Dashboard Architecture
+Completed Foundations
+
+- [x] Dashboard Architecture
 - [x] Security Engine Foundation
-- [x] PostgreSQL Schema Foundation
+- [x] Database Schema Foundation
 - [x] Custom SVG Icon Library
 - [x] Premium Plan Architecture
-- [x] Initial Security Unit Tests
+- [x] Initial Security Tests
 
-In Progress
+In Development
 
 - [ ] Complete Discord.js Bot Runtime
 - [ ] Discord OAuth2 Authentication
@@ -279,21 +291,23 @@ In Progress
 - [ ] Premium Payment Integration
 - [ ] Multi-Server Authorization
 - [ ] Production Docker Deployment
+- [ ] Advanced Security Analytics
+- [ ] Automated Recovery System
 
 ---
 
-🔐 Responsible Security
+🛡️ Security & Privacy
 
-AONIX CORE is designed to protect Discord communities.
+AONIX CORE is designed for legitimate Discord community protection.
 
-All security actions should:
-
-- Follow least-privilege principles.
-- Validate permissions.
-- Preserve relevant audit evidence.
-- Avoid unnecessary destructive actions.
-- Respect Discord API limits.
-- Protect user and server data.
+- Least-Privilege Permissions
+- Secure Authentication
+- Server-Level Isolation
+- Audit Logging
+- API Rate Limit Handling
+- Sensitive Data Protection
+- Secure Configuration Management
+- Verified Administrative Actions
 
 ---
 
@@ -302,9 +316,9 @@ All security actions should:
 Contributions are welcome!
 
 1. Fork the repository.
-2. Create a feature branch.
-3. Make your changes.
-4. Test your implementation.
+2. Create a new feature branch.
+3. Implement your changes.
+4. Add or update tests.
 5. Submit a Pull Request.
 
 Please include clear descriptions of security-related changes.
@@ -313,9 +327,9 @@ Please include clear descriptions of security-related changes.
 
 📜 License
 
-License information will be added before the first public release.
+No license has been specified yet.
 
-Until a license is included in this repository, all rights remain with the copyright holder.
+Until a license is added, all rights remain with the copyright holder.
 
 ---
 
@@ -333,4 +347,6 @@ Focus: Security First. Automation Always.
   <strong>🛡️ AONIX CORE</strong>
   <br>
   Intelligent Protection. Complete Control.
+  <br><br>
+  <strong>SECURITY ABOVE EVERYTHING.</strong>
 </p>
