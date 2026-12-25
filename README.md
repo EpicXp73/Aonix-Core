@@ -3,23 +3,23 @@
 Intelligent Protection. Complete Control.
 
 <p align="center">
-  <img src="docs/assets/aonix-dashboard-overview.png" alt="AONIX CORE Dashboard" width="100%">
+  <strong>The Next-Generation Discord Security & Management Ecosystem</strong>
 </p><p align="center">
-  <strong>The Ultimate Discord Security & Management Ecosystem</strong>
-</p><p align="center">
-  <img src="https://img.shields.io/badge/Project-AONIX%20CORE-2563EB?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Category-Discord%20Security-111827?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Language-TypeScript-3178C6?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Status-Development-orange?style=for-the-badge">
+  <img src="https://img.shields.io/badge/AONIX-CORE-7C3AED?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Discord-Security-5865F2?style=for-the-badge">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge">
 </p>---
 
 🚀 About AONIX CORE
 
-AONIX CORE is an advanced Discord security and management ecosystem designed to protect Discord communities with intelligent security monitoring, advanced moderation, automation, and centralized server management.
+AONIX CORE is an advanced Discord security and management ecosystem designed to protect Discord communities through intelligent security monitoring, advanced moderation, automation, and centralized server management.
 
-Our mission is to deliver a unified platform where security, customization, and server management work together.
+Our Mission: Deliver a unified platform where security, customization, automation, and server management work together.
 
 Intelligent Protection. Complete Control.
+
+---
 
 ✨ Features
 
@@ -51,7 +51,7 @@ Intelligent Protection. Complete Control.
 
 - Music Dashboard
 - Queue Management
-- Play & Pause Controls
+- Play & Pause
 - Resume & Skip
 - Stop & Shuffle
 - Loop Controls
@@ -98,7 +98,7 @@ Full Discord voice playback integration is under development.
 
 🖥️ Premium Dashboard
 
-AONIX CORE features a modern, dark-themed dashboard designed for advanced Discord server management.
+A modern, dark-themed dashboard designed for advanced Discord server management.
 
 Dashboard Modules
 
@@ -162,15 +162,8 @@ AONIX-CORE/
 │
 ├── src/
 │   ├── components/
-│   │   ├── dashboard/
-│   │   ├── DashboardApp.tsx
-│   │   └── PublicSite.tsx
-│   │
+│   │   └── dashboard/
 │   ├── db/
-│   │   ├── schema.ts
-│   │   ├── queries.ts
-│   │   └── index.ts
-│   │
 │   ├── lib/
 │   ├── middleware/
 │   └── types/
@@ -180,9 +173,9 @@ AONIX-CORE/
 │
 ├── docs/
 │   └── assets/
-│       └── aonix-dashboard-overview.png
 │
 ├── tests/
+│
 ├── server.ts
 ├── package.json
 ├── bun.lock
@@ -202,7 +195,7 @@ Requirements
 
 1. Clone Repository
 
-git clone https://github.com/YOUR_USERNAME/Aonix-Core.git
+git clone https://github.com/EpicXp73/Aonix-Core.git
 
 cd Aonix-Core
 
@@ -221,12 +214,12 @@ Configure your environment variables:
 NODE_ENV=development
 PORT=3000
 
-DATABASE_URL=postgresql://user:password@localhost:5432/aonix_core
+DATABASE_URL=
 
 DISCORD_BOT_TOKEN=
 DISCORD_CLIENT_ID=
 DISCORD_CLIENT_SECRET=
-DISCORD_REDIRECT_URI=http://localhost:3000/api/auth/discord/callback
+DISCORD_REDIRECT_URI=
 DISCORD_PUBLIC_KEY=
 
 AONIX_ENCRYPTION_KEY=
@@ -235,7 +228,7 @@ FIREBASE_PROJECT_ID=
 FIREBASE_CLIENT_EMAIL=
 FIREBASE_PRIVATE_KEY=
 
-IMPORTANT: Never publish your ".env" file, Discord Bot Token, OAuth Secret, Database Credentials, or Encryption Keys.
+IMPORTANT: Never upload your ".env" file, Discord Bot Token, OAuth Secret, Database Credentials, or Encryption Keys to GitHub.
 
 4. Run Development
 
@@ -253,7 +246,7 @@ Use the scripts defined in "package.json" and configure database migrations befo
 
 Security is the foundation of AONIX CORE.
 
-Current Security Foundations
+Security Foundations
 
 - AES-256-GCM Encryption
 - HMAC-SHA256 Signature Verification
@@ -335,13 +328,13 @@ Until a license is added, all rights remain with the copyright holder.
 
 🌐 Project Identity
 
-Project: AONIX CORE
-
-Category: Discord Security & Management
-
-Mission: Intelligent Protection. Complete Control.
-
-Focus: Security First. Automation Always.
+Details| Information
+Project| AONIX CORE
+Category| Discord Security & Management
+Language| TypeScript
+Platform| Discord
+Mission| Intelligent Protection
+Focus| Security First
 
 <p align="center">
   <strong>🛡️ AONIX CORE</strong>
