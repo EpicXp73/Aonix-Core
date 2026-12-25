@@ -1,0 +1,6 @@
+{
+  "name": "AONIX CORE",
+  "description": "Intelligent Protection. Complete Control. Security-first Discord management ecosystem with anti-nuke defense, multi-tenant guild controls, custom SVG identity, and real-time monitoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

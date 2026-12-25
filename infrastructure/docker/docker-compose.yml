@@ -1,0 +1,50 @@
+version: "3.9"
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${SQL_DB_NAME:-aonix_core}
+      POSTGRES_USER: ${SQL_USER:-aonix_app}
+      POSTGRES_PASSWORD: ${SQL_PASSWORD:?Set SQL_PASSWORD in environment}
+    volumes:
+      - aonix_pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${SQL_USER:-aonix_app}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - aonix_redis_data:/data
+
+  aonix-web:
+    build:
+      context: ../..
+      dockerfile: infrastructure/docker/Dockerfile
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      NODE_ENV: production
+      SQL_HOST: postgres
+      SQL_DB_NAME: ${SQL_DB_NAME:-aonix_core}
+      SQL_USER: ${SQL_USER:-aonix_app}
+      SQL_PASSWORD: ${SQL_PASSWORD}
+      REDIS_URL: redis://redis:6379
+      AONIX_ENCRYPTION_KEY: ${AONIX_ENCRYPTION_KEY}
+      PAYMENT_WEBHOOK_SECRET: ${PAYMENT_WEBHOOK_SECRET}
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_started
+
+volumes:
+  aonix_pg_data:
+  aonix_redis_data:
